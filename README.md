@@ -4,7 +4,7 @@ I like exploring what AI is capable of and in that process, build some things wh
 
 ### Around AI
 
-I've been curious about how quickly AI is evolving, so I built a platform to follow the latest happenings in the field. From new models and research to interesting applications and industry updates, it brings a little bit of everything together.
+AI is moving fast, and there's a lot more happening than just new model releases. I built **AI Radar** to bring together the things worth keeping an eye on — from research papers and breakthroughs to startups, business moves, new products, and developments shaping the industry.
 
-Take a look [here](https://ai-radar-bbe.pages.dev/).
+If you too are curious about what's happening across the AI space, do give it a try! [AI Radar](https://ai-radar-bbe.pages.dev/).
 
